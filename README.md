@@ -1,6 +1,18 @@
-# PINGEQUA Scout Cap v1.0 — Official Multi-Protocol ESP32-C5 Firmware
+# PINGEQUA Scout Cap v1.0: Quartermaster Integration Fork
 
-Official release repository for **PINGEQUA Scout Cap v1.0** (`ESP32-C5HF4`, `4 MB` Flash, `384 KB` SRAM, no PSRAM) — dual-band (**2.4 GHz + 5 GHz**) Wi-Fi 6 + LNA GNSS expansion module for **M5Stack Cardputer-ADV** (and compatible hosts).
+This is ValleytechSolutions' contribution fork. **PINGEQUA Lab** maintains the
+[official Scout Cap firmware repository](https://github.com/pingequalab/scout-cap-firmware).
+The `v0.2.0` capabilities and flashing examples below are preserved as historical documentation.
+
+> **Current CardputerZero installation: Quartermaster 1.5.15:** use the official
+> [Scout Cap v0.4.1 release](https://github.com/pingequalab/scout-cap-firmware/releases/tag/scout-cap-v0.4.1)
+> and the [Quartermaster Companion installation guide](https://github.com/valleytechsolutions/Quartermaster/blob/v1.5.15/docs/Scout-Companion.md#choose-the-matching-firmware).
+> Choose **Scout Cap Companion** in the app. First installation erases Scout settings and uses
+> native USB with Scout detached; keep Scout's USB empty during seated operation.
+> Host GPIO setup is separate, and existing FLOW2 installations are not migrated automatically.
+> Follow that guide's firmware checks, wiring limits and acceptance scope for CardputerZero.
+
+Hardware reference for **PINGEQUA Scout Cap v1.0** (`ESP32-C5HF4`, `4 MB` Flash, `384 KB` SRAM, no PSRAM) — dual-band (**2.4 GHz + 5 GHz**) Wi-Fi 6 + LNA GNSS expansion module for **M5Stack Cardputer-ADV** (and compatible hosts).
 
 > **Single Core Architecture & Unified Versioning (`v0.2.0`)**:
 > Starting with **`scout-cap-v0.2.0`**, Scout Cap official releases are built directly from the open-source multi-protocol core **[`pingequalab/esp32-c5-companion`](https://github.com/pingequalab/esp32-c5-companion)** (`cardputer-adv-ext-cap-scoutcap` board overlay, MIT source + CC0 `SPEC.md`). Release version numbers stay **1:1 aligned** with `esp32-c5-companion` (`v0.2.0 → v0.3.0 → v0.4.0 → v1.0.0`).
